@@ -1,0 +1,19 @@
+# تجاهل مجلد النموذج المدرب بالكامل
+/trained_model/
+
+# تجاهل مجلدات الكاش الخاصة ببايثون
+__pycache__/
+
+# تجاهل ملفات البيئة الافتراضية (إذا كنت تستخدمها)
+.venv/
+venv/
+
+# تجاهل سجلات TensorBoard
+/notebooks/runs/
+/logs/
+
+# تجاهل أي ملفات تنتهي بـ .log
+*.log
+# Ignore all data files
+data/
+
